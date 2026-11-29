@@ -1,13 +1,13 @@
 Package: cplt
-Version: 2026.11.26-212457-5430ff8
+Version: 2026.11.29-065619-107cc5b
 Architecture: amd64
 Maintainer: Nav <navikt@nav.no>
 Recommends: bubblewrap, libsecret-tools
-Filename: pool/main/c/cplt/cplt_2026.11.26-212457-5430ff8_amd64.deb
-Size: 3648896
-MD5sum: f3212ca98f54ba041a616d123e701ae3
-SHA1: 317a140f27c74d04edd2dba6be27bd19ec557bac
-SHA256: e80b3ad070822c7f307659dd944bc4e913cd85e44def7571744f2299ebbbad64
+Filename: pool/main/c/cplt/cplt_2026.11.29-065619-107cc5b_amd64.deb
+Size: 3647512
+MD5sum: 216df70f5a529ca0cc9ab5d8978ae6f2
+SHA1: fb7f2901dc6ab33fd590cb44612536abceaf533c
+SHA256: a45759f64c665dea432afcc2f40ab7d594c06cd3f9e1583b2500b007e9a36ea6
 Section: devel
 Priority: optional
 Homepage: https://github.com/navikt/cplt
