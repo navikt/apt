@@ -1,13 +1,13 @@
 Package: cplt
-Version: 2026.12.02-210110-81afeba
+Version: 2026.12.03-073056-1aa262c
 Architecture: amd64
 Maintainer: Nav <navikt@nav.no>
 Recommends: bubblewrap, libsecret-tools
-Filename: pool/main/c/cplt/cplt_2026.12.02-210110-81afeba_amd64.deb
-Size: 3647896
-MD5sum: 9d1130ceb1a1f2e77021f55c27a07676
-SHA1: 3f09b7d8cd0715f0bac1a226d8c3c1d330101435
-SHA256: 7980a806b02a1347443305bc75c99c76bfc0fb587daee3e396987666beead7d1
+Filename: pool/main/c/cplt/cplt_2026.12.03-073056-1aa262c_amd64.deb
+Size: 3661956
+MD5sum: 0d26607b91c5075ca58fdfead61497ad
+SHA1: fe8d14a9bf0915259a9fa6ce84c1015aaa99de41
+SHA256: 9b7e5898c8ec64540b2082afe5e8ef49419473ccb0943b340cded1d5608db50e
 Section: devel
 Priority: optional
 Homepage: https://github.com/navikt/cplt
@@ -16,14 +16,14 @@ Description: Sandbox wrapper for GitHub Copilot CLI
  Linux, so an agent only reaches the files and hosts you allow.
 
 Package: nav-pilot
-Version: 2026.12.03-071737-d06d2fe
+Version: 2026.12.03-080502-ce60472
 Architecture: amd64
 Maintainer: Nav <navikt@nav.no>
-Filename: pool/main/n/nav-pilot/nav-pilot_2026.12.03-071737-d06d2fe_amd64.deb
-Size: 7216092
-MD5sum: d4608caa29c9363e7c50fc72370fd33b
-SHA1: 9f55995939db228554fc347c4087f0a59c901f23
-SHA256: 8f30de18857f62eb24e5b74d5753805847903b03bc0bab474a090934ea08aab5
+Filename: pool/main/n/nav-pilot/nav-pilot_2026.12.03-080502-ce60472_amd64.deb
+Size: 7217118
+MD5sum: 0966c6d103777b6f988267c7ec0f6a8d
+SHA1: 9b85dec409aa8906c884f98aeaab362d0e33ddb6
+SHA256: 216d5f5316941b5c1b11e6094496fed1740135232856f6f9e219af2e67507703
 Section: devel
 Priority: optional
 Homepage: https://github.com/navikt/copilot
