@@ -16,14 +16,14 @@ Description: Sandbox wrapper for GitHub Copilot CLI
  Linux, so an agent only reaches the files and hosts you allow.
 
 Package: nav-pilot
-Version: 2026.12.08-100531-7da2a49
+Version: 2026.12.08-121105-be79b2e
 Architecture: amd64
 Maintainer: Nav <navikt@nav.no>
-Filename: pool/main/n/nav-pilot/nav-pilot_2026.12.08-100531-7da2a49_amd64.deb
-Size: 7236228
-MD5sum: adb2200c5933039686be1c8ccbe3e434
-SHA1: 817beef27213b5776e964af97258f097ee16af55
-SHA256: c611f4c1ed29df374e9d96ae0546aec8edcf664c7c6b7a969f15a1fa42f3bc00
+Filename: pool/main/n/nav-pilot/nav-pilot_2026.12.08-121105-be79b2e_amd64.deb
+Size: 7241296
+MD5sum: 06ba492dbbb5a38a981c056e4bd3c643
+SHA1: 48df0bcc29095cd3375679a5d08ab88f7929f85e
+SHA256: 0cef546ae6d9052b2875b76b323cfe51cd4d5f0194bcab4c2965cd4ac0127824
 Section: devel
 Priority: optional
 Homepage: https://github.com/navikt/copilot
