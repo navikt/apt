@@ -1,30 +1,30 @@
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Tue, 29 Dec 2026 20:25:32 +0000
+Date: Tue, 29 Dec 2026 21:25:13 +0000
 Label: Nav
 Origin: Nav
 Suite: stable
 MD5Sum:
- b257d0ec9c453f827a33197b0008656a              136 Release
+ 068a17ad884af7d26b4e114a0caf0d3e              136 Release
  326dec1bafd18804369c8ac20a77219d             1278 main/binary-amd64/Packages
  99bad4608238a6a7042de87fec2e05df              711 main/binary-amd64/Packages.gz
  49071d89ae40c83793aa0f676da72aaa             1278 main/binary-arm64/Packages
  3f2348a264601ccef018cef575e305da              714 main/binary-arm64/Packages.gz
 SHA1:
- dd77be3958d263445980d9b54bfe8ec78fcd51d8              136 Release
+ d3b8c14f422831ec7976f8ffd0dcd9c166386a82              136 Release
  1945fe950f94803d0b56dd9e54f804efc0a0fa58             1278 main/binary-amd64/Packages
  35e9cda16a0d6f46811928356dad38761295ffa3              711 main/binary-amd64/Packages.gz
  4d00e639e69ad681fcb2ce5ef21d63cc8259ce24             1278 main/binary-arm64/Packages
  f7c4e56a46ec6c23fe25e6357a569171efc2886a              714 main/binary-arm64/Packages.gz
 SHA256:
- 0032ed136fe708fbc437befe890fe449fbfe6e058830b53021678cfd6deaafad              136 Release
+ f9cd4ed52c1dcb0a1ced094c1d86ab8f416681a52360d99987d93604f74afabe              136 Release
  5e807c680ebe2d0a16d116c247eaf3643edb4e84860da0ec66e8996df60c7c61             1278 main/binary-amd64/Packages
  c4feed5706d90f80a18fd1e82cdc8410b8c61bf1cab20c0ca903113e6bf54498              711 main/binary-amd64/Packages.gz
  6381437016ff7ff83804465021a0733912d1bce03a76b536d5fb81c9799a3f01             1278 main/binary-arm64/Packages
  d4e999e7b1624b1d4c2b4be66b1e7b6cae9f81812a26fddc989b4dc63a1eab50              714 main/binary-arm64/Packages.gz
 SHA512:
- e7d7d01d4395596dba02e435ad8527f4e7d3e52a4b87147cfff175ed0889ce8d8f40a7c0224167190517d59c9acdcd4a3278384ec38ad3377f61c438290facca              136 Release
+ 80dd02701fd1305ae5a43468930d1a6cdc61ddacd8d6b1c074ad3f0cad1f91d195c2ac23c12ff26752b47e45c8d2527a3e1b8f3986ff7cdbaa59f1297ac614e3              136 Release
  0341232e8bb84a146f012ab74707fe60508c1110f5b80780b30bb3971b768c0d2a90f069cb31dd41e26427b0dc68a0c02ed83164a90797709fbca0276951dc90             1278 main/binary-amd64/Packages
  65708cc70f91d699e2437f90ff6e3d4a57213170d9d3cd897b826062dd36ebf75cc28116c648e857c749b2d5e270763c023e75a34ccc7b21783af3b04600ac41              711 main/binary-amd64/Packages.gz
  4fabb918fbceb5fa68dc0bcc45c9de0208bedc2b06a503e29e416eb59b4a7e069e61f885fce51cfad71729e148312c61d53ade22c5ea44f3c688a45c62770201             1278 main/binary-arm64/Packages
